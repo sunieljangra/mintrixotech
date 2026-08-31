@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=DevOps+%2B+Cloud+Infrastructure+Engineer;Automating+Infrastructure+at+Scale;Linux+%7C+AWS+%7C+Azure+%7C+GCP;Building+AI-Augmented+DevOps+Workflows" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1200&color=B22222&background=00000000&center=true&vCenter=true&width=750&lines=DevOps+%2B+Cloud+Infrastructure+Engineer;Automating+Infrastructure+at+Scale;Linux+%7C+AWS+%7C+Azure+%7C+GCP;Building+AI-Augmented+DevOps+Workflows" alt="Typing SVG" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/status-shipping_infra-2ea44f?style=for-the-badge" />
-<img src="https://img.shields.io/badge/focus-AI%20%2B%20DevOps-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/uptime-obsessed-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/STATUS-SHIPPING%20INFRA-0A1F44?style=for-the-badge&labelColor=8B0000" />
+<img src="https://img.shields.io/badge/FOCUS-AI%20%2B%20DEVOPS-8B0000?style=for-the-badge&labelColor=0A1F44" />
+<img src="https://img.shields.io/badge/UPTIME-OBSESSED-0A1F44?style=for-the-badge&labelColor=8B0000" />
 
 </div>
 
@@ -94,8 +94,8 @@ Infrastructure Engineer → Automation-first → AI-curious → Uptime-obsessed
 ### 📈 GitHub Stats
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=mintrixotech&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mintrixotech&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=mintrixotech&show_icons=true&hide_border=true&count_private=true&bg_color=0A1F44&title_color=B22222&icon_color=B22222&text_color=FFFFFF" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mintrixotech&hide_border=true&background=0A1F44&stroke=B22222&ring=B22222&fire=B22222&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CCCCCC" height="165"/>
 </div>
 
 ---
@@ -104,6 +104,6 @@ Infrastructure Engineer → Automation-first → AI-curious → Uptime-obsessed
 
 **🌐 [mintrixotech.com](https://mintrixotech.com)**
 
-<img src="https://komarev.com/ghpvc/?username=mintrixotech&style=for-the-badge&color=blueviolet" alt="profile views" />
+<img src="https://komarev.com/ghpvc/?username=mintrixotech&style=for-the-badge&color=8B0000" alt="profile views" />
 
 </div>
