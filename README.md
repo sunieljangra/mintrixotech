@@ -95,7 +95,7 @@ Infrastructure Engineer → Automation-first → AI-curious → Uptime-obsessed
 
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=sunieljangra&show_icons=true&hide_border=true&count_private=true&bg_color=0A1F44&title_color=B22222&icon_color=B22222&text_color=FFFFFF" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mintrixotech&hide_border=true&background=0A1F44&stroke=B22222&ring=B22222&fire=B22222&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CCCCCC" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sunieljangra&hide_border=true&background=0A1F44&stroke=B22222&ring=B22222&fire=B22222&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CCCCCC" height="165"/>
 </div>
 
 ---
